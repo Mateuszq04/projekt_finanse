@@ -1,15 +1,21 @@
-# Portfolio Optimization App
+# Projekt Finanse
 
-This project was reorganized into a modular interactive application.
+This is a student project for portfolio analysis and optimization.
+It lets me load stock data, compare assets, and test different portfolio options using Monte Carlo simulations.
 
-## Structure
+## What it does
 
-- `projekt.py` - main entrypoint with an interactive menu
-- `projekt_app/data_loader.py` - download and normalize market data
-- `projekt_app/portfolio.py` - return calculation and Monte Carlo optimization
-- `projekt_app/visualization.py` - plotting and charts
+- Loads market data and prepares it for analysis
+- Computes returns and portfolio statistics
+- Runs Monte Carlo simulations to find good risk/reward combinations
+- Shows charts to compare portfolios with the S&P 500
 
-## Usage
+## Why it’s useful
+
+I built this to practice Python, data handling, and basic finance concepts while having something I can show in my CV.
+It's not a polished trading system, but it demonstrates how I can work with data, do simple optimization, and make results easy to understand.
+
+## How to try it
 
 1. Install dependencies:
    ```bash
@@ -19,4 +25,11 @@ This project was reorganized into a modular interactive application.
    ```bash
    python projekt.py
    ```
-3. Use the menu to load data, analyze assets, run Monte Carlo optimization, and compare the portfolio to S&P 500.
+3. Follow the menu options to load data, analyze assets, run the Monte Carlo process, and view charts.
+
+## Project layout
+
+- `projekt.py` – main script with a menu
+- `projekt_app/data_loader.py` – data loading and normalization
+- `projekt_app/portfolio.py` – portfolio math and Monte Carlo simulation
+- `projekt_app/visualization.py` – charts and result display
